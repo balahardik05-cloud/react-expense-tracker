@@ -58,4 +58,4 @@ react-expense-tracker/
 
 - Portfolio: https://myportfolio-eight-henna-71.vercel.app/
 - GitHub: https://github.com/balahardik05-cloud
-- LinkedIn: https://www.linkedin.com/in/balasubramani-d-5a2b01398/
+- LinkedIn: https://www.linkedin.com/in/balasubramani-d-a3768a288/
