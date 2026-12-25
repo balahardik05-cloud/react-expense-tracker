@@ -1,5 +1,8 @@
 # Expense Tracker
 
+
+**Live Demo:** https://react-expense-tracker-inky-rho.vercel.app/
+
 A personal expense tracker web application built with **React.js**. Add, edit and delete expenses, filter them by category, and see total and monthly spending with a category summary chart. Data is saved in the browser using `localStorage`, so entries remain after refreshing the page.
 
 ## Features
